@@ -1,14 +1,14 @@
 {
-  "versionCode": 26,
-  "versionName": "0.6.8",
-  "notes": "打开一场对话会直接停在最后一句。之前每进一次都停在开头，得自己往下滑到底；往上翻历史时不会被拽回去了 —— 之前只要它还在写，你翻到哪儿都会被拉回底部；右下角加了「回到底部」：翻完一屏历史，点一下就回到最新那条；标题右边多了 ↑ ↓ 两个箭头，直接切上一场 / 下一场对话，不用退出去再点列表；到头的那一个会变淡；每场对话各自记住停在哪，来回切换不会串位置",
-  "url": "https://lezi-novel-download.app.workbuddy.host/lezi-novel-0.6.8.apk?sharecode=D2PWYV2Y2H",
+  "versionCode": 27,
+  "versionName": "0.6.9",
+  "notes": "群聊现在是一类独立的对话：在「工作群」里点一个群，就开一场属于它的新对话，标题自动是「群名 · 时间」；普通对话再也不会被中途套上群 —— 之前那个「这场按哪个群跑」的开关拿掉了。同一份历史里不该一半是某个人说的、一半是群里七嘴八舌说的；会话列表里群聊带一个「群」标记，扫一眼就能分清哪场是群聊、哪场是单聊；每个群会显示已经聊过几场，不用点进去数；群聊开场就是群：输入框直接提示「@ 谁就只有谁答」",
+  "url": "https://lezi-novel-download.app.workbuddy.host/lezi-novel-0.6.9.apk?sharecode=D2PWYV2Y2H",
   "urls": [
-    "https://lezi-novel-download.app.workbuddy.host/lezi-novel-0.6.8.apk?sharecode=D2PWYV2Y2H",
-    "https://github.com/wy51boss/lezi-download/releases/download/v0.6.8/lezi-novel-0.6.8.apk"
+    "https://lezi-novel-download.app.workbuddy.host/lezi-novel-0.6.9.apk?sharecode=D2PWYV2Y2H",
+    "https://github.com/wy51boss/lezi-download/releases/download/v0.6.9/lezi-novel-0.6.9.apk"
   ],
   "homepage": "https://lezi.wuyi.fun",
-  "size": 10071339,
-  "md5": "85bb792042267e8b425a291b2aa5b93d",
-  "releasedAt": "2026-11-30 01:32"
+  "size": 10071343,
+  "md5": "c6260393740ff3478700dcb814fcb610",
+  "releasedAt": "2026-11-30 02:22"
 }
