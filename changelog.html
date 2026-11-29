@@ -258,10 +258,10 @@ footer{border-top:1px solid var(--line);margin-top:40px;
       <span class="pulse"></span>
       <span class="nl">
         <small>当前版本</small>
-        <b data-ver>0.6.8</b>
+        <b data-ver>0.6.9</b>
       </span>
       <span class="nm">
-        <span>versionCode <b data-vcode>26</b></span>
+        <span>versionCode <b data-vcode>27</b></span>
         <span>发布 <b data-built>2026-11-30</b></span>
         <span>Android 8.0+</span>
       </span>
@@ -295,7 +295,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;
       </div>
     </div>
   </div>
-  <div class="copy">乐子小说 · com.lezi.novel · v<span data-ver>0.6.8</span> · 内测版 · Android 8.0+</div>
+  <div class="copy">乐子小说 · com.lezi.novel · v<span data-ver>0.6.9</span> · 内测版 · Android 8.0+</div>
 </footer>
 
 <script>
@@ -310,6 +310,13 @@ footer{border-top:1px solid var(--line);margin-top:40px;
    发布记录，不是事后补的漂亮话。措辞可以整理，事实不许改。
    ════════════════════════════════════════════════════════════ */
 var RELEASES = [
+  { code:27, ver:'0.6.9', date:'2026-11-30', topic:'群聊独立了：只能开一场，不能把普通对话改成群', items:[
+    '群聊现在是一类独立的对话：在「工作群」里点一个群，就开一场属于它的新对话，标题自动是「群名 · 时间」',
+    '普通对话再也不会被中途套上群 —— 之前那个「这场按哪个群跑」的开关拿掉了。同一份历史里不该一半是某个人说的、一半是群里七嘴八舌说的',
+    '会话列表里群聊带一个「群」标记，扫一眼就能分清哪场是群聊、哪场是单聊',
+    '每个群会显示已经聊过几场，不用点进去数',
+    '群聊开场就是群：输入框直接提示「@ 谁就只有谁答」',
+  ]},
   { code:26, ver:'0.6.8', date:'2026-11-30', topic:'聊天不再乱跳：进对话就到最新，翻历史不被拽回', items:[
     '打开一场对话会直接停在最后一句。之前每进一次都停在开头，得自己往下滑到底',
     '往上翻历史时不会被拽回去了 —— 之前只要它还在写，你翻到哪儿都会被拉回底部',
