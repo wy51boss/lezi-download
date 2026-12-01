@@ -1,14 +1,14 @@
 {
-  "versionCode": 27,
-  "versionName": "0.6.9",
-  "notes": "群聊现在是一类独立的对话：在「工作群」里点一个群，就开一场属于它的新对话，标题自动是「群名 · 时间」；普通对话再也不会被中途套上群 —— 之前那个「这场按哪个群跑」的开关拿掉了。同一份历史里不该一半是某个人说的、一半是群里七嘴八舌说的；会话列表里群聊带一个「群」标记，扫一眼就能分清哪场是群聊、哪场是单聊；每个群会显示已经聊过几场，不用点进去数；群聊开场就是群：输入框直接提示「@ 谁就只有谁答」",
-  "url": "https://lezi-novel-download.app.workbuddy.host/lezi-novel-0.6.9.apk?sharecode=D2PWYV2Y2H",
+  "versionCode": 28,
+  "versionName": "0.6.10",
+  "notes": "提问卡答完就变成一行「你选了：X」，选项消失、也点不动了 —— 之前答完还画着三个能点的选项，你分不清自己到底答没答；不想选也行：提问卡下面多了「你自己定，先做起来」，点了它按自己的判断往下做，不用随便挑一个也不用干等；一次只问一个问题，不再连着追问；能自己决定的，它先做完再汇报；伍乐乐不再被关在一本书里：没挂作品也能建书、给书改名、把书移到回收站；它现在能直接换软件主题 —— 跟它说「换成深色」就行",
+  "url": "https://lezi-novel-download.app.workbuddy.host/lezi-novel-0.6.10.apk?sharecode=D2PWYV2Y2H",
   "urls": [
-    "https://lezi-novel-download.app.workbuddy.host/lezi-novel-0.6.9.apk?sharecode=D2PWYV2Y2H",
-    "https://github.com/wy51boss/lezi-download/releases/download/v0.6.9/lezi-novel-0.6.9.apk"
+    "https://lezi-novel-download.app.workbuddy.host/lezi-novel-0.6.10.apk?sharecode=D2PWYV2Y2H",
+    "https://github.com/wy51boss/lezi-download/releases/download/v0.6.10/lezi-novel-0.6.10.apk"
   ],
   "homepage": "https://lezi.wuyi.fun",
-  "size": 10071343,
-  "md5": "c6260393740ff3478700dcb814fcb610",
-  "releasedAt": "2026-11-30 02:22"
+  "size": 10071339,
+  "md5": "f708e638d9df7b119ae0165f2a120f7e",
+  "releasedAt": "2026-12-02 02:26"
 }
